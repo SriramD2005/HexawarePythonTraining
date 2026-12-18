@@ -12,3 +12,6 @@ class Employee:
 
 employee = Employee(1, 'abc', 25, 50000, 'active')
 print(employee)
+
+###########################
+
